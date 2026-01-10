@@ -1,4 +1,4 @@
-# ParkZone - Vehicle Parking App
+# ParkZone - Vehicle Parking System
 
 A multi-user web application to manage 4-wheeler parking lots and vehicle reservations with role-based access for administrators and users.
 
@@ -36,15 +36,27 @@ This application allows administrators to create and manage parking lots and use
 
 ## Installation & Setup
 
-- **Clone the repo:**
+- **Clone the Repository:**
    ```bash
-   git clone https://github.com/23f3001593/vehicle-parking-app-v1.git
+   git clone https://github.com/ommakadia5/parkzone-vehicle-parking-system.git
+   cd parkzone-vehicle-parking-system
 
-- **Install dependencies:**
+- **Create and Activate a Virtual Environment:**
+   ```bash
+   python -m venv venv
+   venv\Scripts\activate
+
+- **Install Dependencies:**
     ```bash
     pip install -r requirements.txt
 
-- **Run the app:**
+- **Create the Database:**
+    ```bash
+    cd models
+    python create_db.py
+    cd ..
+
+- **Run the Application:**
     ```bash
     python app.py
 
@@ -54,8 +66,8 @@ This application allows administrators to create and manage parking lots and use
 
 ---
 
-## Acknowledgements
+## Author
 
-> This project was independently developed by **Om Manish Makadia (23f3001593)** as part of the **MAD1 Project** for the **IITM BS Degree Program**.
+> This project was independently designed and developed by [**Om Makadia**](https://github.com/ommakadia5).
 
 ---
